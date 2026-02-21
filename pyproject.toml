@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=42", "setuptools-scm>=8", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["serstor"]
+
+[tool.mypy]
+strict = true
+packages = "serstor"
+
+[tool.pylint]
+
+[tool.isort]
+profile = "black"
+
+[project]
+name = "serstor"
+version = "0.2.1"
+authors = [
+  { name="David Malaschonok", email="david.malaschonok@sit.fraunhofer.de" },
+]
+description = "Store arbitrary data in an SQLite database."
+dependencies = [
+  "pydantic"
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy",
+  "pre-commit",
+  "pylint",
+]

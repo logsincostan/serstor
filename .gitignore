@@ -1,0 +1,5 @@
+*.egg-info
+
+# local dev environment
+.devcontainer
+.gitlab-ci.yml
